@@ -2,26 +2,31 @@
 [![rank](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/ponorogo/worst-alarm-cat/rank.svg)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
 [![reward](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/ponorogo/worst-alarm-cat/reward.svg)](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
 
-# World's Worst Alarm Clock: Wake the Cat
+# The Alarm Clock Has Tried Everything
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c5cff)](https://make.fun/competitions/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
-[![GitHub](https://img.shields.io/badge/GitHub-ponorogo%2Fworst--alarm--cat-181717)](https://github.com/ponorogo/worst-alarm-cat)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+The cat has tried nothing. The cat is winning by a landslide.
 
-A tiny alarm clock gives it everything it has — both bells ringing, mouth
-wide open, a megaphone pressed point-blank to the cheek, sweat flying — and
-the enormous orange cat sleeps through all of it, sleep bubbles drifting up
-while the morning sun is already in the window.
+A giant orange cat sleeps in perfect, smug serenity on a woven rug —
+paws tucked, eyes shut, whiskers unbothered — while a tiny red alarm
+clock has a complete breakdown beside its ear. The clock is sweating,
+screaming, ringing, waving one desperate arm, shouting through a
+megaphone directly into the cat's ear, and holding a hand-lettered
+sign that reads **WAKE UP!** as a final resort.
 
-One flat, text-free 1024×1024 illustration, drawn deterministically with PIL
-(supersampled 2×, then downscaled). No caption, no letters, no numerals —
-just effort versus serenity.
+It is not working. It will never work. The size difference is the
+whole joke: all of that frantic effort, aimed at a creature roughly
+twenty times its size that has not even twitched.
 
 ## Run
 
 ```sh
-python3 main.py
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 -P -s main.py
 ```
 
-Writes `entry.png` to `$MAKEFUN_OUTPUT_DIR` (default `/output`).
-Requires Pillow.
+This writes `out/entry.png` (1024×1024 JPEG, standard library only —
+no Pillow required). Without `MAKEFUN_OUTPUT_DIR`, the program writes
+to `/output/entry.png`.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
